@@ -1,5 +1,5 @@
 # Introduction
 # Requirements
 # Use Cases
-# Process diagram
+# Process flow diagram
 # Database relational diagram
